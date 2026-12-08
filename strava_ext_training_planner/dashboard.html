@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Training Planner</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Training Planner</h1>
+    <nav id="tabs">
+      <button data-tab="calendar">Calendar</button>
+      <button data-tab="charts">HR zones &amp; trends</button>
+      <button data-tab="goals">Goals</button>
+      <button data-tab="settings">Settings</button>
+    </nav>
+  </header>
+  <div id="banner" role="status"></div>
+  <main id="view"></main>
+  <dialog id="dialog"></dialog>
+  <footer><a href="https://www.strava.com/dashboard" target="_blank" rel="noopener">Open my Strava account</a><span id="attribution"></span></footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
